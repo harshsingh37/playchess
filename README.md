@@ -1,6 +1,6 @@
-# ♟️ Socket Chess – Real-Time Multiplayer Chess Game
+# ♟️ PlayChess – Real-Time Multiplayer Chess Game
 
-Socket Chess is a real-time multiplayer chess game built using **Java Spring Boot** and **WebSockets**.  
+PlayChess is a real-time multiplayer chess game built using **Java Spring Boot** and **WebSockets**.  
 It allows two players to play chess in real time through a web browser using a socket-based communication model.
 
 ---
